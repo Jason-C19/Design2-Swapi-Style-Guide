@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swapi Style Guide</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-wrap">
+        <div class="brand">Swapi Style Guide</div>
+        <nav class="nav">
+          <a href="#logo">Logo</a>
+          <a href="#colours">Colours</a>
+          <a href="#typography">Typography</a>
+          <a href="#components">Components</a>
+          <a href="#controls">Controls</a>
+          <a href="#icons">Icons</a>
+          <a href="#imagery">Imagery</a>
+          <a href="#mascot">Mascot</a>
+          <a href="#states">States</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Swapi</h1>
+        <p>
+          Swapi is a community-driven marketplace designed to make buying and
+          selling second-hand items simple, safe, and accessible. The design
+          system focuses on clarity, warmth, and usability to create a friendly
+          and inclusive experience for all users.
+        </p>
+      </section>
+
+      <section id="logo" class="panel">
+        <h2 class="section-title">Wordmark & Logo</h2>
+        <p class="section-copy">
+          The wordmark and logo are presented using the Onit branding style.
+          These variations ensure flexibility across different backgrounds while
+          maintaining visual consistency and recognizability within the Swapi
+          platform.
+        </p>
+
+        <div class="logo-row">
+          <div class="logo-label">Wordmark</div>
+          <div class="logo-box logo-black">onit</div>
+          <div class="logo-box logo-primary">onit</div>
+          <div class="logo-box logo-secondary">onit</div>
+        </div>
+
+        <div class="logo-row">
+          <div class="logo-label">Logo</div>
+          <div class="logo-box logo-black">onit</div>
+          <div class="logo-box logo-primary">onit</div>
+          <div class="logo-box logo-secondary">onit</div>
+        </div>
+
+        <div class="logo-row">
+          <div class="logo-label">Logo Mark</div>
+          <div class="logo-box small-mark logo-black">on</div>
+          <div class="logo-box small-mark logo-primary">on</div>
+          <div class="logo-box small-mark logo-secondary">on</div>
+        </div>
+      </section>
+
+      <section id="colours" class="panel">
+        <h2 class="section-title">Colours</h2>
+        <p class="section-copy">
+          The colour palette balances warmth and trust. The primary brown
+          creates a welcoming tone, while the secondary blue communicates
+          reliability. Supporting colours are used for states, backgrounds, and
+          accessibility.
+        </p>
+
+        <div class="grid grid-2 colour-main-grid">
+          <div>
+            <h3 class="subheading">Primary</h3>
+            <div class="swatch-lg primary-bg">#AF6E4D</div>
+            <p class="shade-label">Shade</p>
+            <div class="shade-row shade-row-8">
+              <div class="swatch-sm shade1"></div>
+              <div class="swatch-sm shade2"></div>
+              <div class="swatch-sm shade3"></div>
+              <div class="swatch-sm shade4"></div>
+              <div class="swatch-sm shade5"></div>
+              <div class="swatch-sm shade6"></div>
+              <div class="swatch-sm shade7"></div>
+              <div class="swatch-sm shade8"></div>
+            </div>
+            <p class="shade-label">Tint</p>
+            <div class="shade-row shade-row-8">
+              <div class="swatch-sm tint1"></div>
+              <div class="swatch-sm tint2"></div>
+              <div class="swatch-sm tint3"></div>
+              <div class="swatch-sm tint4"></div>
+              <div class="swatch-sm tint5"></div>
+              <div class="swatch-sm tint6"></div>
+              <div class="swatch-sm tint7"></div>
+              <div class="swatch-sm tint8"></div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="subheading">Secondary</h3>
+            <div class="swatch-lg secondary-bg">#4D8EAF</div>
+            <p class="shade-label">Shade</p>
+            <div class="shade-row shade-row-8">
+              <div class="swatch-sm s-shade1"></div>
+              <div class="swatch-sm s-shade2"></div>
+              <div class="swatch-sm s-shade3"></div>
+              <div class="swatch-sm s-shade4"></div>
+              <div class="swatch-sm s-shade5"></div>
+              <div class="swatch-sm s-shade6"></div>
+              <div class="swatch-sm s-shade7"></div>
+              <div class="swatch-sm s-shade8"></div>
+            </div>
+            <p class="shade-label">Tint</p>
+            <div class="shade-row shade-row-8">
+              <div class="swatch-sm s-tint1"></div>
+              <div class="swatch-sm s-tint2"></div>
+              <div class="swatch-sm s-tint3"></div>
+              <div class="swatch-sm s-tint4"></div>
+              <div class="swatch-sm s-tint5"></div>
+              <div class="swatch-sm s-tint6"></div>
+              <div class="swatch-sm s-tint7"></div>
+              <div class="swatch-sm s-tint8"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="big-subheading">State Color</h3>
+        <div class="grid grid-4">
+          <div>
+            <div class="swatch-tile success-bg dark-text">#5DAF4D</div>
+            <p class="tile-label">Success Color</p>
+          </div>
+          <div>
+            <div class="swatch-tile warning-bg dark-text">#FFBA00</div>
+            <p class="tile-label">Warning Color</p>
+          </div>
+          <div>
+            <div class="swatch-tile info-bg light-text">#335D73</div>
+            <p class="tile-label">Info Color</p>
+          </div>
+          <div>
+            <div class="swatch-tile error-bg light-text">#9F3500</div>
+            <p class="tile-label">Error Color</p>
+          </div>
+        </div>
+
+        <h3 class="big-subheading">Text Color</h3>
+        <div class="grid grid-4">
+          <div class="swatch-tile light-text text1-bg">#262424</div>
+          <div class="swatch-tile light-text text2-bg">#231C1C</div>
+          <div class="swatch-tile light-text text3-bg">#1B1111</div>
+          <div class="swatch-tile light-text text4-bg">#0F0A0A</div>
+        </div>
+
+        <h3 class="big-subheading">Background Color</h3>
+        <div class="grid grid-4 blue-outline">
+          <div class="swatch-tile dark-text bg1-bg">#F6F6F6</div>
+          <div class="swatch-tile dark-text bg2-bg">#F3F3F3</div>
+          <div class="swatch-tile dark-text bg3-bg">#FAFAFA</div>
+          <div class="swatch-tile dark-text bg4-bg">#EEEEEE</div>
+        </div>
+
+        <h3 class="big-subheading">Gray Color</h3>
+        <div class="grid grid-4">
+          <div class="swatch-tile dark-text gray1-bg">#A7A7A7</div>
+          <div class="swatch-tile dark-text gray2-bg">#BEBEBE</div>
+          <div class="swatch-tile dark-text gray3-bg">#CFCFCF</div>
+          <div class="swatch-tile dark-text gray4-bg">#E3E3E3</div>
+        </div>
+      </section>
+
+      <section id="typography" class="panel">
+        <h2 class="section-title">Typography</h2>
+        <p class="section-copy">
+          Typography creates hierarchy, readability, and personality across the
+          Swapi interface. The combination of Ofelia Display and Lotus Eden
+          supports both expressive headings and clear supporting text for
+          marketplace browsing, product details, and actions.
+        </p>
+
+        <div class="typeface-wrap">
+          <div class="type-big">Aa</div>
+          <div>
+            <div class="type-head">
+              <h3>Typeface</h3>
+              <p class="type-name">Ofelia Display</p>
+            </div>
+            <div class="font-chips">
+              <div class="font-chip">
+                <div class="font-sample extra-bold">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Extrabold</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample bold">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Bold</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample medium">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Medium</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample regular">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Regular</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample light">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Light</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample extra-light">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Extralight</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample thin">Aa</div>
+                <div class="font-info">
+                  <strong>Ofelia Display</strong><span>Thin</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="typeface-wrap no-border">
+          <div class="type-big">Aa</div>
+          <div>
+            <div class="type-head">
+              <h3>Typeface</h3>
+              <p class="type-name">Lotus Eden</p>
+            </div>
+            <div class="font-chips">
+              <div class="font-chip">
+                <div class="font-sample black">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Black</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample extra-bold">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>UltraBold</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample extra-bold">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Extrabold</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample bold">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Bold</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample medium">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Medium</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample regular">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Regular</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample light">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Light</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample extra-light">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>ExtraLight</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample extra-light">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>UltraLight</span>
+                </div>
+              </div>
+              <div class="font-chip">
+                <div class="font-sample thin">Aa</div>
+                <div class="font-info">
+                  <strong>Lotus Eden</strong><span>Thin</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <p class="section-copy">
+          This type scale supports consistent sizing and weight across headings,
+          subtitles, body copy, buttons, and captions. It helps Swapi maintain
+          readability and visual structure across screens and interface
+          components.
+        </p>
+
+        <div class="type-scale-row type-scale-head">
+          <div></div>
+          <div>Size</div>
+          <div>Weight</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-1">Display 1</div>
+          <div class="muted">85dp / 85sp / 4rem / 64px</div>
+          <div class="muted">Black</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-2">Display 2</div>
+          <div class="muted">75dp / 75sp / 3.5rem / 56px</div>
+          <div class="muted">ExtraBold</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-3">Heading 1</div>
+          <div class="muted">64dp / 64sp / 3rem / 48px</div>
+          <div class="muted">ExtraBold</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-4">Heading 2</div>
+          <div class="muted">53dp / 53sp / 2.5rem / 40px</div>
+          <div class="muted">Bold</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-5">Heading 3</div>
+          <div class="muted">43dp / 43sp / 2rem / 32px</div>
+          <div class="muted">Bold</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-6">Heading 4</div>
+          <div class="muted">37dp / 37sp / 1.75rem / 28px</div>
+          <div class="muted">Medium</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-7">Heading 5</div>
+          <div class="muted">32dp / 32sp / 1.5rem / 24px</div>
+          <div class="muted">Light</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name heading6">Heading 6</div>
+          <div class="muted">27dp / 27sp / 1.25rem / 20px</div>
+          <div class="muted">Extralight</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-8">Subtitle 1</div>
+          <div class="muted">24dp / 24sp / 1.125rem / 18px</div>
+          <div class="muted">Medium</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-9">Subtitle 2</div>
+          <div class="muted">21dp / 21sp / 1rem / 16px</div>
+          <div class="muted">Medium</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-10">Body 1</div>
+          <div class="muted">21dp / 21sp / 1rem / 16px</div>
+          <div class="muted">Regular</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-11">Body 2</div>
+          <div class="muted">19dp / 19sp / 0.875rem / 14px</div>
+          <div class="muted">Light</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-12">Button 1</div>
+          <div class="muted">21dp / 21sp / 1rem / 16px</div>
+          <div class="muted">Bold</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-13">Button 2</div>
+          <div class="muted">19dp / 19sp / 0.875rem / 14px</div>
+          <div class="muted">Medium</div>
+        </div>
+        <div class="type-scale-row">
+          <div class="scale-name scale-14">Caption</div>
+          <div class="muted">16dp / 16sp / 0.75rem / 12px</div>
+          <div class="muted">Light Italic</div>
+        </div>
+      </section>
+
+      <section id="components" class="panel">
+        <h2 class="section-title">Components</h2>
+        <p class="section-copy">
+          Swapi components are designed to be reusable, approachable, and easy
+          to scan. Product cards and carousels support listing discovery while
+          keeping information clear and visually balanced.
+        </p>
+
+        <h3 class="big-subheading small-top">Carousel</h3>
+        <div class="carousel-grid">
+          <div class="product-box">
+            <div class="product-photo"></div>
+            <div class="dots"><span></span><span></span></div>
+          </div>
+          <div class="product-box transparent-box">
+            <div class="product-photo"></div>
+            <div class="dots"><span></span><span></span></div>
+          </div>
+          <div class="product-box transparent-box">
+            <div class="tag-defect">Defect</div>
+            <div class="product-photo"></div>
+            <div class="dots"><span></span><span></span></div>
+          </div>
+          <div class="product-box">
+            <div class="product-photo"></div>
+            <div class="dots"><span></span><span></span></div>
+          </div>
+          <div class="product-box transparent-box">
+            <div class="tag-defect">Defect</div>
+            <div class="product-photo"></div>
+            <div class="dots"><span></span><span></span></div>
+          </div>
+          <div class="product-box hidden-box"></div>
+        </div>
+
+        <h3 class="big-subheading">Card</h3>
+        <div class="mini-card">
+          <div class="mini-photo"></div>
+          <div class="mini-body">
+            <div class="mini-row">
+              <span>Coastline Sofa</span><span>$50</span>
+            </div>
+            <div class="muted small-text">2km away</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="controls" class="panel">
+        <h2 class="section-title">Textfields</h2>
+        <p class="section-copy">
+          Inputs and textfields are designed to support common marketplace
+          actions such as registration, reviews, shipping details, and messages.
+          Clear labels, spacing, and state feedback help improve usability and
+          reduce confusion.
+        </p>
+
+        <div class="fields-grid">
+          <div class="input-demo">
+            <div class="stars">☆☆☆☆☆</div>
+            <div class="review-title">Review title</div>
+            <div class="muted">Review body</div>
+            <div class="reviewer-row">
+              <div class="avatar"></div>
+              <div>
+                <div>Reviewer name</div>
+                <div class="muted">Date</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="input-demo purple-outline">
+            <label>Email</label>
+            <input placeholder="Value" />
+            <label>Password</label>
+            <input placeholder="Value" />
+            <div class="btn-pill secondary-bg full-width">Register</div>
+          </div>
+        </div>
+
+        <div class="fields-grid second-fields">
+          <div class="input-demo">
+            <div class="shipping-title">Shipping information</div>
+            <div class="muted bottom-space">We ship within 2 working days</div>
+            <label>Full Name</label>
+            <input placeholder="Value" />
+            <label>Location</label>
+            <select>
+              <option>Value</option>
+            </select>
+            <label>Delivery note</label>
+            <textarea placeholder="Value"></textarea>
+            <div class="terms">
+              <input type="checkbox" checked />
+              <span>I accept the terms</span>
+            </div>
+            <div class="terms-link">Read our T&amp;Cs</div>
+            <div class="btn-pill success-bg full-width">
+              Save shipping information
+            </div>
+          </div>
+
+          <div class="input-demo">
+            <div class="shipping-title">Shipping information</div>
+            <div class="muted bottom-space">We ship within 2 working days</div>
+            <label class="error-text">Full Name</label>
+            <input placeholder="Value" class="error-border" />
+            <label>Location</label>
+            <select>
+              <option>Value</option>
+            </select>
+            <label>Delivery note</label>
+            <textarea placeholder="Value"></textarea>
+            <div class="terms">
+              <input type="checkbox" checked />
+              <span>I accept the terms</span>
+            </div>
+            <div class="terms-link">Read our T&amp;Cs</div>
+            <div class="btn-pill disabled-bg full-width">
+              Save shipping information
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="section-title">Selectors</h2>
+        <p class="section-copy">
+          Selector patterns support filtering, date entry, dropdowns, and
+          range-based choices. These controls help users refine searches and
+          complete tasks efficiently across the Swapi experience.
+        </p>
+
+        <div class="selectors-grid">
+          <div class="component-card">
+            <div class="muted bottom-space">Label</div>
+            <div class="btn-row">
+              <div class="pill-outline">DD</div>
+              <div class="pill-outline">MM</div>
+              <div class="pill-outline">YYYY</div>
+            </div>
+
+            <select class="small-select">
+              <option>2025</option>
+            </select>
+
+            <div class="purple-inline">
+              <select class="double-select">
+                <option>Sep</option>
+              </select>
+              <select class="double-select">
+                <option>2025</option>
+              </select>
+            </div>
+
+            <div class="range-row"><span>Label</span><span>$0-100</span></div>
+            <div class="range-line">
+              <div class="range-dot left-dot"></div>
+              <div class="range-dot right-dot"></div>
+            </div>
+          </div>
+
+          <div class="dropdown-demo">
+            <h3 class="big-subheading small-top">Dropdown</h3>
+            <div class="dropdown-box">
+              <div class="dropdown-row">
+                <span>Material</span
+                ><img
+                  src="assets/Rectangle 114.svg"
+                  alt="Dropdown icon"
+                  class="inline-icon"
+                />
+              </div>
+              <div class="dropdown-row">
+                <span>Condition</span
+                ><img
+                  src="assets/Rectangle 114.svg"
+                  alt="Dropdown icon"
+                  class="inline-icon"
+                />
+              </div>
+              <div class="dropdown-row no-border-row">
+                <span>Colour</span
+                ><img
+                  src="assets/Rectangle 114.svg"
+                  alt="Dropdown icon"
+                  class="inline-icon"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="dropdown-demo">
+            <div class="dropdown-box">
+              <div class="dropdown-top">
+                <span>Material</span
+                ><img
+                  src="assets/Rectangle 114.svg"
+                  alt="Dropdown icon"
+                  class="inline-icon rotate-icon"
+                />
+              </div>
+              <div class="dropdown-text">
+                This table is crafted from solid oak wood, known for its
+                durability, natural grain patterns, and warm finish.
+              </div>
+              <div class="dropdown-row">
+                <span>Condition</span
+                ><img
+                  src="assets/Rectangle 114.svg"
+                  alt="Dropdown icon"
+                  class="inline-icon"
+                />
+              </div>
+              <div class="dropdown-row no-border-row">
+                <span>Colour</span
+                ><img
+                  src="assets/Rectangle 114.svg"
+                  alt="Dropdown icon"
+                  class="inline-icon"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title nav-top">Navigation Bar</h2>
+        <p class="section-copy">
+          The navigation system is designed for fast, familiar movement across
+          the app. Labels and icons support clear wayfinding and help users move
+          between core marketplace areas.
+        </p>
+        <div class="nav-icons">
+          <div>
+            <img
+              src="assets/Group 8811.svg"
+              alt="Home icon"
+              class="nav-svg"
+            /><span>Home</span>
+          </div>
+          <div>
+            <img
+              src="assets/Vector-2.svg"
+              alt="My Trades icon"
+              class="nav-svg"
+            /><span>My Trades</span>
+          </div>
+          <div>
+            <img
+              src="assets/Vector-1.svg"
+              alt="Post icon"
+              class="nav-svg"
+            /><span>Post</span>
+          </div>
+          <div>
+            <img
+              src="assets/Vector 1.svg"
+              alt="Chats icon"
+              class="nav-svg"
+            /><span>Chats</span>
+          </div>
+          <div>
+            <img
+              src="assets/Layer 2.svg"
+              alt="Profile icon"
+              class="nav-svg"
+            /><span>Profile</span>
+          </div>
+        </div>
+
+        <h2 class="section-title search-top">Search Bar</h2>
+        <p class="section-copy">
+          Search is kept simple and visible so users can quickly look for
+          products, categories, and marketplace content.
+        </p>
+        <div class="search-wrap">
+          <input placeholder="Search" class="search-input" />
+          <span class="search-icon">⌕</span>
+        </div>
+      </section>
+
+      <section id="icons" class="panel">
+        <h2 class="section-title">Buttons</h2>
+        <p class="section-copy">
+          Button styles support primary and secondary actions while keeping
+          calls-to-action easy to spot. Rounded shapes and clear contrast help
+          maintain a friendly, accessible interface.
+        </p>
+        <div class="btn-row">
+          <div class="btn-pill button-blue1">Sign up</div>
+          <div class="btn-pill button-blue2 dark-text">Sign up</div>
+          <div class="btn-pill button-blue3">Sign up</div>
+        </div>
+
+        <h2 class="section-title icon-top">Icons</h2>
+        <p class="section-copy">
+          Swapi’s iconography uses soft, rounded forms to feel approachable and
+          easy to read. This helps reduce harshness in the interface and
+          supports inclusive navigation.
+        </p>
+
+        <div class="actual-icons-grid">
+          <div class="icon-card">
+            <img src="assets/Camera.svg" alt="Camera icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img
+              src="assets/Group 1.svg"
+              alt="Calendar icon"
+              class="icon-svg"
+            />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Group 8.svg" alt="Lock icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img
+              src="assets/Group 8738.svg"
+              alt="Location icon"
+              class="icon-svg"
+            />
+          </div>
+          <div class="icon-card">
+            <img
+              src="assets/Group 8791.svg"
+              alt="Money icon"
+              class="icon-svg"
+            />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Group 8811.svg" alt="Eye icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img
+              src="assets/Group 8854.svg"
+              alt="Clock icon"
+              class="icon-svg"
+            />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Group 8860.svg" alt="Pin icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Group 8862.svg" alt="Edit icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Layer 2.svg" alt="Person icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Vector 1.svg" alt="Phone icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Vector-1.svg" alt="Cart icon" class="icon-svg" />
+          </div>
+          <div class="icon-card">
+            <img
+              src="assets/Vector-2.svg"
+              alt="Handshake icon"
+              class="icon-svg"
+            />
+          </div>
+          <div class="icon-card">
+            <img src="assets/Vector.svg" alt="Trash icon" class="icon-svg" />
+          </div>
+        </div>
+
+        <h2 class="section-title icon-top">Payment Icons</h2>
+        <div class="payment-grid">
+          <div class="payment-card">
+            <img
+              src="assets/Group 10.svg"
+              alt="PayPal logo"
+              class="payment-svg"
+            />
+          </div>
+          <div class="payment-card">
+            <img
+              src="assets/Group 14.svg"
+              alt="Visa logo"
+              class="payment-svg"
+            />
+          </div>
+          <div class="payment-card">
+            <img
+              src="assets/Group 8859.svg"
+              alt="Mastercard logo"
+              class="payment-svg"
+            />
+          </div>
+        </div>
+
+        <h2 class="section-title icon-top">Emoji</h2>
+        <p class="section-copy">
+          Otto reaction icons help add warmth and personality to the interface
+          while still clearly communicating sentiment and feedback states.
+        </p>
+        <div class="emoji-grid svg-emoji-grid">
+          <div>
+            <img
+              src="assets/Group 8841.svg"
+              alt="Not good reaction inactive"
+              class="emoji-svg"
+            /><span>Not good</span>
+          </div>
+          <div>
+            <img
+              src="assets/Group 8842.svg"
+              alt="Good reaction inactive"
+              class="emoji-svg"
+            /><span>Good</span>
+          </div>
+          <div>
+            <img
+              src="assets/Group 8845.svg"
+              alt="Excellent reaction inactive"
+              class="emoji-svg"
+            /><span>Excellent</span>
+          </div>
+          <div>
+            <img
+              src="assets/Group 8846.svg"
+              alt="Not good reaction active"
+              class="emoji-svg"
+            /><span class="bold-label">Not good</span>
+          </div>
+          <div>
+            <img
+              src="assets/Group 8847.svg"
+              alt="Good reaction active"
+              class="emoji-svg"
+            /><span class="bold-label">Good</span>
+          </div>
+          <div>
+            <img
+              src="assets/Group 8848.svg"
+              alt="Excellent reaction active"
+              class="emoji-svg"
+            /><span class="bold-label">Excellent</span>
+          </div>
+        </div>
+
+        <h2 class="section-title icon-top">Pagination</h2>
+        <p class="section-copy">
+          Pagination patterns provide a clear way to move through content and
+          keep longer browsing flows manageable.
+        </p>
+        <div class="dots left-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="pagination-row">
+          <span>〈</span><span>1</span><span class="page-current">2</span
+          ><span>3</span><span>4</span><span>5</span><span>6</span
+          ><span>〉</span>
+        </div>
+
+        <h2 class="section-title icon-top">Camera Scan</h2>
+        <p class="section-copy">
+          Supporting utility icons, like scan actions, help extend Swapi’s
+          functionality while keeping the interface visually consistent.
+        </p>
+        <div class="camera-scan-wrap">
+          <img
+            src="assets/Camera.svg"
+            alt="Camera scan icon"
+            class="camera-scan-svg"
+          />
+        </div>
+      </section>
+
+      <section id="imagery" class="panel">
+        <h2 class="section-title">Imagery & Iconography</h2>
+        <p class="section-copy">
+          Swapi uses clean, well-lit photos to maintain a clear and uncluttered
+          interface. This visual clarity helps users focus on the furniture
+          itself and improves accessibility by reducing visual noise. Rounded
+          icon styles help the interface feel more welcoming, approachable, and
+          easy to navigate.
+        </p>
+      </section>
+
+      <section id="mascot" class="panel">
+        <h2 class="section-title">Mascot</h2>
+        <p class="section-copy">
+          Otto the Otter represents care, continuity, and the joy of giving
+          meaningful items a second life. This mascot supports Swapi’s message
+          that pre-loved objects can still be valuable, useful, and cherished
+          again by someone new.
+        </p>
+
+        <div class="mascot-wrap">
+          <img
+            src="assets/Frame_5003.png"
+            alt="Otto the Otter mascot"
+            class="mascot-image"
+          />
+          <div class="mascot-copy">
+            <h3 class="big-subheading small-top">Otto</h3>
+            <p class="section-copy mascot-text">
+              Like an otter holding onto a treasured pebble, Otto symbolizes how
+              items can move from one owner to another without losing meaning.
+              He reinforces the warmth, trust, and care that define the Swapi
+              marketplace experience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="states" class="panel">
+        <h2 class="section-title state-title">
+          Checkbox, Radio button and Toggle
+        </h2>
+        <p class="section-copy">
+          State variations show how controls behave across enabled, hover,
+          selected, and disabled conditions. These patterns help keep
+          interactions predictable, readable, and accessible.
+        </p>
+
+        <h3 class="big-subheading small-top">Checkbox</h3>
+        <div class="check-grid">
+          <div></div>
+          <div class="check-head">enabled</div>
+          <div class="check-head">hover</div>
+          <div class="check-head">disabled</div>
+
+          <div class="check-label">unselected</div>
+          <div class="check-icon">☐</div>
+          <div class="check-icon secondary-text">☐</div>
+          <div class="check-icon disabled-text">■</div>
+
+          <div class="check-label">selected</div>
+          <div class="check-icon info-text">☑</div>
+          <div class="check-icon secondary-text">☑</div>
+          <div class="check-icon disabled-text">☑</div>
+
+          <div class="check-label">indeterminate</div>
+          <div class="check-icon info-text">⊟</div>
+          <div class="check-icon secondary-text">⊟</div>
+          <div class="check-icon disabled-text">⊟</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3 class="big-subheading small-top">Radio button</h3>
+        <div class="check-grid">
+          <div></div>
+          <div class="check-head">enabled</div>
+          <div class="check-head">hover</div>
+          <div class="check-head">disabled</div>
+
+          <div class="check-label">unselected</div>
+          <div class="check-icon">◯</div>
+          <div class="check-icon secondary-text">◯</div>
+          <div class="check-icon disabled-text">◯</div>
+
+          <div class="check-label">selected</div>
+          <div class="check-icon info-text">◉</div>
+          <div class="check-icon secondary-text">◉</div>
+          <div class="check-icon disabled-text">◉</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3 class="big-subheading small-top">Toggle</h3>
+        <div class="check-grid">
+          <div></div>
+          <div class="check-head">enabled</div>
+          <div class="check-head">hover</div>
+          <div class="check-head">disabled</div>
+
+          <div class="check-label">off</div>
+          <div class="check-icon">◐</div>
+          <div class="check-icon secondary-text">◐</div>
+          <div class="check-icon disabled-text">◐</div>
+
+          <div class="check-label">on</div>
+          <div class="check-icon info-text">◑</div>
+          <div class="check-icon secondary-text">◑</div>
+          <div class="check-icon disabled-text">◑</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
